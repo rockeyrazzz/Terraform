@@ -1,0 +1,16 @@
+# Terraform
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfvars
+**/*.tfvars.json
+
+# Logs
+crash.log
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
